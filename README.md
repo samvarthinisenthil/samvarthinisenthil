@@ -1,8 +1,10 @@
 <img src="assets/quiet-header.svg" alt="Samvarthini. DevSecOps and cloud security." width="100%">
 
-I’m a cybersecurity undergraduate building small labs to learn **what should stop a release and what deserves a closer look.**
+## About me
 
-Open to DevSecOps, DevOps, and Cloud internships.
+I’m pursuing a **B.E. in Computer Science and Engineering (Cyber Security)** at Sri Shakthi Institute of Engineering and Technology, Coimbatore. I’m graduating in **2028**.
+
+I’ve interned in cybersecurity at **Coimbatore City Municipal Corporation** and **Hackup Technology**, and in web development at **InternPe**. I’m now building small DevSecOps labs and looking for internships in DevSecOps, DevOps, or Cloud.
 
 ## Selected work
 
