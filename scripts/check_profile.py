@@ -1,21 +1,21 @@
-"""Check image descriptions and portfolio sections without contacting external sites."""
+"""Validate the profile's accessible header and two project links."""
 from pathlib import Path
 import re
-import xml.etree.ElementTree as ET
+from xml.etree import ElementTree as ET
 
 root = Path(__file__).resolve().parents[1]
-readme = (root / "README.md").read_text(encoding="utf-8")
-assets = re.findall(r'<img\s+src="(assets/[^"]+)"\s+[^>]*?alt="([^"]+)"', readme)
-local_images = re.findall(r'<img\s+src="assets/[^"]+"', readme)
-assert len(local_images) == len(assets) == 3, "Missing image or alt text"
-for name, alt in assets:
-    path = (root / name).resolve()
-    assert path.is_relative_to(root / "assets")
-    svg = ET.parse(path).getroot()
-    ns = "{http://www.w3.org/2000/svg}"
-    assert svg.tag == ns + "svg" and svg.get("viewBox"), name
-    assert svg.findtext(ns + "title") and alt.strip(), name
-    assert not svg.findall(".//" + ns + "script"), name
-for heading in ("What I’m building", "How I work", "Beyond the repo"):
-    assert "## " + heading in readme, heading
-print("Verified three accessible fieldnotes illustrations and portfolio sections.")
+readme = (root / 'README.md').read_text(encoding='utf-8')
+images = re.findall(r'<img\s+src="(assets/[^"]+)"\s+alt="([^"]+)"', readme)
+assert len(images) == 1, 'Expected one accessible header image'
+filename, alt = images[0]
+asset = (root / filename).resolve()
+assert asset.is_relative_to(root / 'assets')
+ns = '{http://www.w3.org/2000/svg}'
+svg = ET.parse(asset).getroot()
+assert svg.tag == ns + 'svg' and svg.get('viewBox')
+assert svg.findtext(ns + 'title') and alt.strip()
+assert not svg.findall('.//' + ns + 'script')
+assert '## Selected work' in readme and '## Currently learning' in readme
+for name in ('secureship-continuous-compliance', 'b1-network-anomaly-detection'):
+    assert f'https://github.com/samvarthinisenthil/{name}' in readme, name
+print('Accessible profile header and both project links verified.')
