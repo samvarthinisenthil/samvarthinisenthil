@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 140" role="img" aria-labelledby="t">
+<title id="t">SecureShip: 12 unit tests passed</title>
+<rect x="1" y="1" width="1098" height="138" rx="13" fill="#f5f1e5" stroke="#a9b4a0" stroke-width="2"/>
+<text x="34" y="101" fill="#668975" font-family="DejaVu Serif,Georgia,serif" font-size="81">01</text>
+<path d="M169 25v90" stroke="#9bb39e"/>
+<text x="196" y="45" fill="#426b57" font-family="DejaVu Sans Mono,monospace" font-size="16" letter-spacing="1.5">PREVENT / RELEASE CONTROL</text>
+<text x="194" y="97" fill="#143d34" font-family="DejaVu Serif,Georgia,serif" font-size="40" font-weight="bold">SecureShip</text>
+<rect x="800" y="43" width="269" height="54" rx="27" fill="#143d34"/>
+<text x="934.5" y="76" text-anchor="middle" fill="#f4f8de" font-family="DejaVu Sans Mono,monospace" font-size="16">12 tests passed</text>
+</svg>

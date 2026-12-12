@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" role="img" aria-labelledby="t d">
+<title id="t">Security fieldnotes by Samvarthini</title><desc id="d">An editorial cover in dark forest green, warm ivory and citrine with an original contour-line motif.</desc>
+<defs><clipPath id="frame"><rect x="1" y="1" width="1098" height="368" rx="17"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1100" height="370" fill="#f5f1e5"/>
+<path d="M745 0H1100V370H705Q657 295 705 241T728 117Q673 58 745 0Z" fill="#143d34"/>
+<g fill="none" stroke="#b9d79b" stroke-width="1.7" stroke-opacity=".8">
+<path d="M770 -20 C674 47 841 115 759 189 S873 281 725 396"/>
+<path d="M795 -20 C699 47 866 115 784 189 S898 281 750 396"/>
+<path d="M820 -20 C724 47 891 115 809 189 S923 281 775 396"/>
+<path d="M845 -20 C749 47 916 115 834 189 S948 281 800 396"/>
+<path d="M870 -20 C774 47 941 115 859 189 S973 281 825 396"/>
+<path d="M895 -20 C799 47 966 115 884 189 S998 281 850 396"/>
+<path d="M920 -20 C824 47 991 115 909 189 S1023 281 875 396"/>
+<path d="M945 -20 C849 47 1016 115 934 189 S1048 281 900 396"/>
+<path d="M970 -20 C874 47 1041 115 959 189 S1073 281 925 396"/>
+<path d="M995 -20 C899 47 1066 115 984 189 S1098 281 950 396"/>
+<path d="M1020 -20 C924 47 1091 115 1009 189 S1123 281 975 396"/>
+<path d="M1045 -20 C949 47 1116 115 1034 189 S1148 281 1000 396"/>
+<path d="M1070 -20 C974 47 1141 115 1059 189 S1173 281 1025 396"/>
+<path d="M1095 -20 C999 47 1166 115 1084 189 S1198 281 1050 396"/>
+</g>
+<path d="M736 309H1051" stroke="#a9ce94" stroke-opacity=".65"/>
+<text x="1049" y="337" text-anchor="end" fill="#e1eecf" font-family="DejaVu Sans Mono,monospace" font-size="15">CONTROL / SIGNAL / EVIDENCE</text>
+<circle cx="913" cy="180" r="51" fill="#e3efaf"/><text x="913" y="198" text-anchor="middle" fill="#143d34" font-family="DejaVu Serif,Georgia,serif" font-size="52">S</text>
+<g fill="#143d34">
+<text x="58" y="64" font-family="DejaVu Sans Mono,monospace" font-weight="bold" font-size="18" letter-spacing="2">SAMVARTHINI</text>
+<path d="M59 89H613" stroke="#759080"/>
+<text x="52" y="178" font-family="DejaVu Serif,Georgia,serif" font-size="69" font-weight="bold">Security</text>
+<text x="52" y="256" font-family="DejaVu Serif,Georgia,serif" font-size="69" font-weight="bold">fieldnotes.</text>
+<rect x="59" y="294" width="522" height="38" rx="19" fill="#e2e9cb"/>
+<text x="79" y="318" font-family="DejaVu Sans Mono,monospace" font-size="15">DEVSECOPS  /  CLOUD SECURITY  /  DEFENSIVE LABS</text>
+</g>
+</g>
+<rect x="1" y="1" width="1098" height="368" rx="17" fill="none" stroke="#a9b4a0" stroke-width="2"/>
+</svg>

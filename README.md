@@ -1,85 +1,36 @@
-<h1 align="center">Samvarthini</h1>
+<img src="assets/fieldnotes-cover.svg" width="100%" alt="Samvarthini | Security fieldnotes. DevSecOps, cloud security, and defensive engineering.">
 
-<p align="center">
-  <img src="assets/secureship-banner.svg" alt="Samvarthini, DevSecOps and cloud portfolio: Build with evidence. Ship with confidence." width="100%">
-</p>
+I’m a cybersecurity undergraduate interested in two sides of the same problem: **what should stop a release, and what should raise an alert?** I build small labs that make those decisions visible and testable.
 
-<p align="center">
-  <a href="#02--tools-ive-built"><img src="assets/badge-portfolio.svg" alt="Explore flagship project"></a>
-  <a href="https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/runs/48940046339"><img src="assets/badge-evidence.svg" alt="See passing CI evidence"></a>
-  <a href="https://github.com/samvarthinisenthil?tab=repositories"><img src="assets/badge-repos.svg" alt="Browse GitHub repositories"></a>
-</p>
+**Open to DevSecOps, DevOps, and Cloud internships.** [Browse my GitHub repositories](https://github.com/samvarthinisenthil?tab=repositories)
 
-## 01 / About me
+## What I’m building
 
-<table>
-<tr>
-<td width="25%" align="center"><img src="assets/about-mark.svg" alt="Samvarthini’s S monogram" width="205"></td>
-<td><strong>Cybersecurity undergraduate focused on DevSecOps and Cloud.</strong><p>I build projects that make security checks repeatable. I like following a failed check back to the rule that caught it, then showing the fix and the passing run.</p><p><strong>Open to:</strong> DevSecOps, DevOps, and Cloud internships.</p></td>
-</tr>
-</table>
+<a href="https://github.com/samvarthinisenthil/secureship-continuous-compliance"><img src="assets/fieldnotes-secureship.svg" width="100%" alt="SecureShip field note: prevent unsafe releases with five image controls. Twelve tests passed."></a>
 
-## 02 / Tools I’ve built
+**[SecureShip](https://github.com/samvarthinisenthil/secureship-continuous-compliance)** · Secure CI/CD for a containerized Flask service. The first Trivy scan flagged vulnerable packages. The patched image passed five controls and the live health check. In a separate demo, CI rejected a root-configured image.
 
-<a href="https://github.com/samvarthinisenthil/secureship-continuous-compliance"><img src="assets/project-secureship.svg" alt="SecureShip: 12 passing automated tests, five image controls, and a CycloneDX SBOM" width="100%"></a>
+[Passing run](https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/runs/48940046339) · [Rejected demo PR](https://github.com/samvarthinisenthil/secureship-continuous-compliance/pull/1)
 
-**[SecureShip: Continuous Compliance & Control Validation](https://github.com/samvarthinisenthil/secureship-continuous-compliance)** checks a containerized Flask service before release. The first scan flagged vulnerable packages. The image was patched without lowering the severity threshold. In a separate negative test, CI rejected a root-configured container.
+<a href="https://github.com/samvarthinisenthil/b1-network-anomaly-detection"><img src="assets/fieldnotes-anomaly.svg" width="100%" alt="B1 field note: investigate unusual network activity. 12 of 12 synthetic anomalies detected, with nine false positives."></a>
 
-- Build and scan the exact local Docker image. Check the user, exposed port, and health probe, and match scan evidence to the image ID.
-- Generate a CycloneDX SBOM and verify a real HTTP response from the running container.
-- Inspect the [passing main run](https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/runs/48940046339) and the [closed demo PR](https://github.com/samvarthinisenthil/secureship-continuous-compliance/pull/1). These runs demonstrate the CI policy, not a signed release or enforced merge protection.
+**[B1 Network Anomaly Detection](https://github.com/samvarthinisenthil/b1-network-anomaly-detection)** · Isolation Forest scored 156 synthetic network windows. It caught all 12 labeled anomalies and flagged nine normal windows. Those false positives are useful: they show the difference between an anomaly score and an incident.
 
-`Docker` `GitHub Actions` `Python` `Flask` `Trivy`
+**Also exploring:** NHI Sentinel, a prototype for reviewing service identities, permission changes, and sample runtime events.
 
-```bash
-python -m unittest discover -s tests -v
-bash scripts/container-check.sh secureship:local
-```
+## How I work
 
-## 03 / Selected projects
+**Define the rule → test a passing and failing case → keep the evidence.**
 
-<a href="https://github.com/samvarthinisenthil/b1-network-anomaly-detection"><img src="assets/project-b1.svg" alt="B1 network anomaly detection: 156 synthetic windows, 12 of 12 labeled anomalies detected, and nine false positives" width="100%"></a>
+- **Build:** Python, Flask, Linux, Git, Docker and GitHub Actions.
+- **Validate:** Trivy image scanning, CycloneDX SBOMs and network log analysis.
+- **Learning:** AWS IAM and Kubernetes fundamentals, required merge checks and signed release provenance.
 
-**[B1: Network Anomaly Detection](https://github.com/samvarthinisenthil/b1-network-anomaly-detection)** uses Isolation Forest to flag unusual network behavior. Tested on synthetic Zeek-format logs with Suricata alert context. Eight automated tests passed. The detection results are from the lab, not from production traffic.
+[![SecureShip compliance](https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/workflows/compliance.yml/badge.svg?branch=main&event=push)](https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/workflows/compliance.yml)
+[![Profile CI](https://github.com/samvarthinisenthil/samvarthinisenthil/actions/workflows/profile-ci.yml/badge.svg?branch=main)](https://github.com/samvarthinisenthil/samvarthinisenthil/actions/workflows/profile-ci.yml)
 
-`Python` `scikit-learn` `PyOD` `network logs`
+## Beyond the repo
 
-**NHI Sentinel** is an identity-risk prototype. It visualizes non-human identities, permission changes, and sample runtime events, with a focus on spotting privileges that build up over time. The demo uses sample events.
-
-`Python` `Flask` `identity and access management`
-
-## 04 / Skills & workflow
-
-<img src="assets/toolkit.svg" alt="Toolkit: Linux, Python, GitHub Actions, Docker, Trivy, and AWS fundamentals" width="100%">
-
-<img src="assets/workflow.svg" alt="Workflow: define a control, run the check, inspect the evidence, fix the cause, retest" width="100%">
-
-| Area | Tools and concepts |
-| :--- | :--- |
-| Delivery | Linux, Git, GitHub, GitHub Actions, Docker |
-| Development | Python, Flask, SQL, unittest |
-| Security | Container scanning, CycloneDX SBOMs, network log analysis, least privilege |
-| Cloud and identity | AWS fundamentals, AWS IAM concepts, Kubernetes fundamentals |
-
-## 05 / Achievements & training
-
-- **1st place**, V3CTOR_26 National-Level CTF, October 2026.
-- **5th place**, Vichara Manthana 2.0 State-Level CTF, October 2026.
-- **Training:** AWS Cloud Practitioner Essentials and Cisco Networking Basics.
-
-## 06 / Live GitHub
-
-<a href="https://github.com/samvarthinisenthil/samvarthinisenthil/actions/workflows/profile-ci.yml"><img src="https://github.com/samvarthinisenthil/samvarthinisenthil/actions/workflows/profile-ci.yml/badge.svg?branch=main" alt="Live badge: GitHub profile checks"></a>
-<a href="https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/workflows/compliance.yml"><img src="https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/workflows/compliance.yml/badge.svg?branch=main&amp;event=push" alt="Live badge: SecureShip main branch compliance"></a>
-
-[SecureShip workflow runs](https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions) · [B1 workflow runs](https://github.com/samvarthinisenthil/b1-network-anomaly-detection/actions) · [GitHub activity](https://github.com/samvarthinisenthil?tab=overview)
-
-The strip below illustrates the delivery pipeline. The badges above link to real GitHub Actions workflows and update as GitHub runs them.
-
-<img src="assets/pipeline-motion.svg" alt="Animated pipeline: test, scan, validate, and report" width="100%">
-
-## 07 / Let’s connect
-
-<a href="https://github.com/samvarthinisenthil?tab=repositories"><img src="assets/footer.svg" alt="Explore my DevSecOps projects" width="100%"></a>
-
-Interested in **secure CI/CD, cloud security, or internship collaboration**? Start with [my public repositories](https://github.com/samvarthinisenthil?tab=repositories).
+**1st place** · V3CTOR_26 National-Level CTF  
+**5th place** · Vichara Manthana 2.0 State-Level CTF  
+**Training** · AWS Cloud Practitioner Essentials and Cisco Networking Basics
