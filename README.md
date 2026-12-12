@@ -1,34 +1,40 @@
 <h1 align="center">Samvarthini</h1>
 
 <p align="center">
-  <img src="assets/secureship-banner.svg" alt="DevSecOps and Cloud. Build it. Check it. Ship it. SecureShip passed 12 tests; CI rejected the root-user demo." width="100%">
+  <img src="assets/secureship-banner.svg" alt="Samvarthini, DevSecOps and cloud portfolio: Build with evidence. Ship with confidence." width="100%">
 </p>
 
 <p align="center">
-  <a href="#02--flagship-project"><strong>FLAGSHIP PROJECT</strong></a> ·
-  <a href="#04--skills--workflow"><strong>SKILLS</strong></a> ·
-  <a href="#06--live-github"><strong>LIVE GITHUB</strong></a>
+  <a href="#02--tools-ive-built"><img src="assets/badge-portfolio.svg" alt="Explore flagship project"></a>
+  <a href="https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/runs/48940046339"><img src="assets/badge-evidence.svg" alt="See passing CI evidence"></a>
+  <a href="https://github.com/samvarthinisenthil?tab=repositories"><img src="assets/badge-repos.svg" alt="Browse GitHub repositories"></a>
 </p>
 
 ## 01 / About me
 
-**Cybersecurity undergraduate focused on DevSecOps and Cloud.**
+<table>
+<tr>
+<td width="25%" align="center"><img src="assets/about-mark.svg" alt="Samvarthini’s S monogram" width="205"></td>
+<td><strong>Cybersecurity undergraduate focused on DevSecOps and Cloud.</strong><p>I build projects that make security checks repeatable. I like following a failed check back to the rule that caught it, then showing the fix and the passing run.</p><p><strong>Open to:</strong> DevSecOps, DevOps, and Cloud internships.</p></td>
+</tr>
+</table>
 
-I build projects that make security checks repeatable. My favorite part is a good failing run: I can point to the rule that caught the issue, explain the fix, and show that the next run passed.
-
-**Open to:** DevSecOps, DevOps, and Cloud internships.
-
-## 02 / Flagship project
+## 02 / Tools I’ve built
 
 <a href="https://github.com/samvarthinisenthil/secureship-continuous-compliance"><img src="assets/project-secureship.svg" alt="SecureShip: 12 passing automated tests, five image controls, and a CycloneDX SBOM" width="100%"></a>
 
-**[SecureShip: Continuous Compliance & Control Validation](https://github.com/samvarthinisenthil/secureship-continuous-compliance)** checks a containerized Flask service before release. The first scan flagged vulnerable packages. I patched the image without lowering the severity threshold, then ran a separate negative test in which CI rejected a root-configured container.
+**[SecureShip: Continuous Compliance & Control Validation](https://github.com/samvarthinisenthil/secureship-continuous-compliance)** checks a containerized Flask service before release. The first scan flagged vulnerable packages. The image was patched without lowering the severity threshold. In a separate negative test, CI rejected a root-configured container.
 
 - Build and scan the exact local Docker image. Check the user, exposed port, and health probe, and match scan evidence to the image ID.
 - Generate a CycloneDX SBOM and verify a real HTTP response from the running container.
 - Inspect the [passing main run](https://github.com/samvarthinisenthil/secureship-continuous-compliance/actions/runs/48940046339) and the [closed demo PR](https://github.com/samvarthinisenthil/secureship-continuous-compliance/pull/1). These runs demonstrate the CI policy, not a signed release or enforced merge protection.
 
 `Docker` `GitHub Actions` `Python` `Flask` `Trivy`
+
+```bash
+python -m unittest discover -s tests -v
+bash scripts/container-check.sh secureship:local
+```
 
 ## 03 / Selected projects
 
@@ -43,6 +49,8 @@ I build projects that make security checks repeatable. My favorite part is a goo
 `Python` `Flask` `identity and access management`
 
 ## 04 / Skills & workflow
+
+<img src="assets/toolkit.svg" alt="Toolkit: Linux, Python, GitHub Actions, Docker, Trivy, and AWS fundamentals" width="100%">
 
 <img src="assets/workflow.svg" alt="Workflow: define a control, run the check, inspect the evidence, fix the cause, retest" width="100%">
 
@@ -71,5 +79,7 @@ The strip below illustrates the delivery pipeline. The badges above link to real
 <img src="assets/pipeline-motion.svg" alt="Animated pipeline: test, scan, validate, and report" width="100%">
 
 ## 07 / Let’s connect
+
+<a href="https://github.com/samvarthinisenthil?tab=repositories"><img src="assets/footer.svg" alt="Explore my DevSecOps projects" width="100%"></a>
 
 Interested in **secure CI/CD, cloud security, or internship collaboration**? Start with [my public repositories](https://github.com/samvarthinisenthil?tab=repositories).

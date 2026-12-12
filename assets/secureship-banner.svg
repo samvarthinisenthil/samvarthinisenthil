@@ -1,44 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 405" role="img" aria-labelledby="title desc">
-  <title id="title">Samvarthini — DevSecOps and Cloud portfolio</title>
-  <desc id="desc">Build it. Check it. Ship it. SecureShip pipeline run: tests, image scan and health check passed. A separate demo rejected a root container.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#10192b"/><stop offset="1" stop-color="#111626"/></linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 H 0 V 28" fill="none" stroke="#8ca2c6" stroke-opacity=".10"/></pattern>
-  </defs>
-  <rect x="1" y="1" width="1098" height="403" rx="25" fill="url(#bg)" stroke="#526487" stroke-width="2"/>
-  <rect x="2" y="2" width="1096" height="401" rx="24" fill="url(#grid)"/>
-  <g font-family="DejaVu Sans Mono,monospace">
-    <circle cx="39" cy="39" r="5" fill="#5eead4"/>
-    <text x="58" y="45" fill="#90a7c7" font-weight="bold" font-size="17">SAMVARTHINI / ENGINEERING PORTFOLIO</text>
-    <text x="1058" y="45" fill="#90a7c7" font-size="16" text-anchor="end">01 / DEVSECOPS</text>
-    <path d="M 38 67 H 1062" stroke="#39465e"/>
-    <text x="43" y="112" fill="#b3a6ff" font-size="17">CI/CD  •  CLOUD  •  SECURITY</text>
-  </g>
-  <g font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="63">
-    <text x="38" y="187" fill="#f2f6ff">Build it.</text>
-    <text x="38" y="259" fill="#5eead4">Check it.</text>
-    <text x="38" y="331" fill="#f2f6ff">Ship it.</text>
-  </g>
-  <g font-family="DejaVu Sans Mono,monospace">
-    <text x="42" y="371" fill="#bbcadf" font-size="17">Python / Docker / GitHub Actions</text>
-    <rect x="587" y="106" width="470" height="253" rx="17" fill="#0c1423" stroke="#455a79" stroke-width="1.5"/>
-    <rect x="587" y="106" width="470" height="52" rx="17" fill="#19253c"/>
-    <path d="M 587 158 H 1057" stroke="#455a79"/>
-    <circle cx="612" cy="132" r="4" fill="#b3a6ff"/><circle cx="626" cy="132" r="4" fill="#5eead4"/>
-    <text x="646" y="139" fill="#dbe5f7" font-size="17">SECURESHIP / CI EVIDENCE</text>
-    <g fill="#e5edff" font-size="17">
-      <text x="611" y="191">01  Automated tests</text>
-      <text x="611" y="223">02  Image scan policy</text>
-      <text x="611" y="255">03  HTTP health check</text>
-      <text x="611" y="287">04  Root-user demo</text>
-    </g>
-    <g font-size="16" font-weight="bold" text-anchor="end">
-      <text x="1034" y="191" fill="#5eead4">12 PASS</text>
-      <text x="1034" y="223" fill="#5eead4">PASS</text>
-      <text x="1034" y="255" fill="#5eead4">PASS</text>
-      <text x="1034" y="287" fill="#fdbba9">REJECTED</text>
-    </g>
-    <path d="M 611 305 H 1034" stroke="#39465e"/>
-    <text x="611" y="332" fill="#a9bbd5" font-size="15">> test  /  scan  /  validate  /  evidence</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 425" role="img" aria-labelledby="title">
+<title id="title">Samvarthini: Build with evidence. Ship with confidence.</title>
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#977d6c" stroke-opacity=".09"/></pattern></defs>
+<rect x="1" y="1" width="1098" height="423" rx="18" fill="#1b1715" stroke="#6d4d3d" stroke-width="2"/>
+<rect x="2" y="2" width="1096" height="421" rx="17" fill="url(#grid)"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#f0a18a">
+<text x="35" y="41">S / DEVSECOPS ENGINEERING</text><text x="1062" y="41" text-anchor="end">PORTFOLIO / 2026</text>
+<path d="M34 61H1066" stroke="#6d4d3d" />
+<text x="35" y="105">CYBERSECURITY UNDERGRAD / SECURE DELIVERY</text>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="53" font-weight="bold">
+<text x="32" y="180" fill="#fff3e8">Build with evidence.</text>
+<text x="32" y="245" fill="#f1876b">Ship with confidence.</text>
+<text x="34" y="299" fill="#fff3e8" font-size="30">Samvarthini</text>
+</g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e6c9b6">
+<text x="36" y="333">Python / Docker / GitHub Actions</text>
+<circle cx="42" cy="384" r="5" fill="#f1876b"/><text x="57" y="389" font-size="14">OPEN TO DEVSECOPS / CLOUD INTERNSHIPS</text>
+</g>
+<rect x="695" y="92" width="365" height="302" rx="12" fill="#131110" stroke="#795542"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="15">
+<text x="716" y="125" fill="#f4937b">SECURESHIP / CI EVIDENCE</text>
+<path d="M716 141H1039" stroke="#654436"/>
+<text x="717" y="173" fill="#f3ddca">TESTS / automated</text><text x="1034" y="173" fill="#a8ddb6" text-anchor="end">12 PASS</text>
+<text x="717" y="206" fill="#f3ddca">SCAN / policy</text><text x="1034" y="206" fill="#a8ddb6" text-anchor="end">PASS</text>
+<text x="717" y="239" fill="#f3ddca">HTTP / smoke check</text><text x="1034" y="239" fill="#a8ddb6" text-anchor="end">PASS</text>
+<rect x="708" y="252" width="338" height="29" fill="#38251d"/>
+<text x="717" y="272" fill="#f3ddca">ROOT / negative test</text><text x="1034" y="272" fill="#ff9a82" text-anchor="end">REJECTED</text>
+<path d="M716 302H1039" stroke="#654436"/>
+<path d="M717 338h37l12-18 15 30 20-38 22 26h45l16-13 18 13h26l14-22 16 22h79" stroke="#f1876b" fill="none" stroke-width="2"/>
+<text x="717" y="371" fill="#ddc4ad" font-size="13">&gt; test / scan / validate / report</text>
+</g>
 </svg>

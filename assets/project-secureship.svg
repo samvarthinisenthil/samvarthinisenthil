@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" role="img" aria-labelledby="t">
 <title id="t">SecureShip — Continuous Compliance &amp; Control Validation</title>
-<rect x="1" y="1" width="1098" height="218" rx="19" fill="#111a2c" stroke="#435577" stroke-width="2"/>
-<rect x="36" y="31" width="7" height="85" rx="3.5" fill="#5eead4"/>
+<rect x="1" y="1" width="1098" height="218" rx="19" fill="#1e1916" stroke="#6d4d3d" stroke-width="2"/>
+<rect x="36" y="31" width="7" height="85" rx="3.5" fill="#ef8d74"/>
 <g font-family="DejaVu Sans,Arial,sans-serif">
-<text x="62" y="45" fill="#b3a6ff" font-size="17" font-weight="bold">01 / SECURE DELIVERY</text>
-<text x="60" y="91" fill="#f2f6ff" font-size="38" font-weight="bold">SecureShip</text>
-<text x="62" y="125" fill="#b7c7df" font-size="18">Continuous Compliance &amp; Control Validation</text>
-<g transform="translate(62,150)"><rect width="300" height="46" rx="8" fill="#19253d"/><text x="14" y="29" fill="#5eead4" font-size="18" font-weight="bold">12</text><text x="112" y="29" fill="#e4eafa" font-size="15">automated tests</text></g>
-<g transform="translate(392,150)"><rect width="300" height="46" rx="8" fill="#19253d"/><text x="14" y="29" fill="#5eead4" font-size="18" font-weight="bold">05</text><text x="112" y="29" fill="#e4eafa" font-size="15">image controls</text></g>
-<g transform="translate(722,150)"><rect width="300" height="46" rx="8" fill="#19253d"/><text x="14" y="29" fill="#5eead4" font-size="18" font-weight="bold">SBOM</text><text x="112" y="29" fill="#e4eafa" font-size="15">CycloneDX output</text></g>
+<text x="62" y="45" fill="#eba48c" font-size="17" font-weight="bold">01 / SECURE DELIVERY</text>
+<text x="60" y="91" fill="#fff1e5" font-size="38" font-weight="bold">SecureShip</text>
+<text x="62" y="125" fill="#dcc2af" font-size="18">Continuous Compliance &amp; Control Validation</text>
+<g transform="translate(62,150)"><rect width="300" height="46" rx="8" fill="#362821"/><text x="14" y="29" fill="#ef8d74" font-size="18" font-weight="bold">12</text><text x="112" y="29" fill="#f3decc" font-size="15">automated tests</text></g>
+<g transform="translate(392,150)"><rect width="300" height="46" rx="8" fill="#362821"/><text x="14" y="29" fill="#ef8d74" font-size="18" font-weight="bold">05</text><text x="112" y="29" fill="#f3decc" font-size="15">image controls</text></g>
+<g transform="translate(722,150)"><rect width="300" height="46" rx="8" fill="#362821"/><text x="14" y="29" fill="#ef8d74" font-size="18" font-weight="bold">SBOM</text><text x="112" y="29" fill="#f3decc" font-size="15">CycloneDX output</text></g>
 </g>
 </svg>

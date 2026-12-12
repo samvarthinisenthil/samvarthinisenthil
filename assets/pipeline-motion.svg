@@ -5,12 +5,12 @@
 @keyframes slide{to{stroke-dashoffset:-114}}
 @media (prefers-reduced-motion:reduce){.trace{animation:none}}
 </style>
-<rect x="1" y="1" width="1098" height="148" rx="18" fill="#111a2c" stroke="#435577" stroke-width="2"/>
-<text x="38" y="35" fill="#b3a6ff" font-family="DejaVu Sans Mono,monospace" font-size="17">SECURESHIP / PIPELINE VIEW</text>
-<path d="M100 83 H1000" fill="none" stroke="#3d5273" stroke-width="5"/>
-<path class="trace" d="M 100 83 H 1000" fill="none" stroke="#5eead4" stroke-width="5"/>
-<g transform="translate(115,83)"><circle r="13" stroke="#5eead4" stroke-width="3" fill="#14223a"/><circle r="4" fill="#5eead4"/><text y="41" text-anchor="middle" fill="#f2f6ff" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Test</text></g>
-<g transform="translate(405,83)"><circle r="13" stroke="#5eead4" stroke-width="3" fill="#14223a"/><circle r="4" fill="#5eead4"/><text y="41" text-anchor="middle" fill="#f2f6ff" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Scan</text></g>
-<g transform="translate(695,83)"><circle r="13" stroke="#5eead4" stroke-width="3" fill="#14223a"/><circle r="4" fill="#5eead4"/><text y="41" text-anchor="middle" fill="#f2f6ff" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Validate</text></g>
-<g transform="translate(985,83)"><circle r="13" stroke="#5eead4" stroke-width="3" fill="#14223a"/><circle r="4" fill="#5eead4"/><text y="41" text-anchor="middle" fill="#f2f6ff" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Report</text></g>
+<rect x="1" y="1" width="1098" height="148" rx="18" fill="#1e1916" stroke="#6d4d3d" stroke-width="2"/>
+<text x="38" y="35" fill="#eba48c" font-family="DejaVu Sans Mono,monospace" font-size="17">SECURESHIP / PIPELINE VIEW</text>
+<path d="M100 83 H1000" fill="none" stroke="#6a4b3d" stroke-width="5"/>
+<path class="trace" d="M 100 83 H 1000" fill="none" stroke="#ef8d74" stroke-width="5"/>
+<g transform="translate(115,83)"><circle r="13" stroke="#ef8d74" stroke-width="3" fill="#362821"/><circle r="4" fill="#ef8d74"/><text y="41" text-anchor="middle" fill="#fff1e5" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Test</text></g>
+<g transform="translate(405,83)"><circle r="13" stroke="#ef8d74" stroke-width="3" fill="#362821"/><circle r="4" fill="#ef8d74"/><text y="41" text-anchor="middle" fill="#fff1e5" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Scan</text></g>
+<g transform="translate(695,83)"><circle r="13" stroke="#ef8d74" stroke-width="3" fill="#362821"/><circle r="4" fill="#ef8d74"/><text y="41" text-anchor="middle" fill="#fff1e5" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Validate</text></g>
+<g transform="translate(985,83)"><circle r="13" stroke="#ef8d74" stroke-width="3" fill="#362821"/><circle r="4" fill="#ef8d74"/><text y="41" text-anchor="middle" fill="#fff1e5" font-size="21" font-family="DejaVu Sans,Arial,sans-serif">Report</text></g>
 </svg>
